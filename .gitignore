@@ -25,3 +25,7 @@ dist-ssr
 
 # Full-size image originals and drafts (kept locally, ~33 MB)
 design/source/
+
+# Impeccable runtime cache (config.json is shared)
+.impeccable/hook.cache.json
+.impeccable/config.local.json
