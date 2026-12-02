@@ -1,0 +1,119 @@
+/*
+ * Antartech design tokens
+ * Derived from the kerny.io reference (measured from its live CSS on 2026-12-02).
+ * Every component should read from these variables — never hard-code values.
+ * See DESIGN.md for usage rules.
+ */
+:root {
+  /* ---------- Color: neutrals ---------- */
+  --color-paper: #fafafc;        /* page canvas (cool off-white) */
+  --color-surface: #ffffff;      /* cards, inputs, floating nav */
+  --color-surface-sunken: #f1f1f5; /* inset panels, image wells */
+  --color-line: #eff0f4;         /* hairline borders */
+  --color-line-strong: #d7d7df;  /* dividers on white */
+
+  --color-ink: #111111;          /* primary text, primary buttons */
+  --color-ink-soft: #464659;     /* secondary headings */
+  --color-muted: #5b5b74;        /* body copy on paper, nav links */
+  --color-subtle: #8f9199;       /* captions, meta, placeholders */
+  --color-faint: #b7b9c2;        /* disabled, decorative text */
+
+  /* ---------- Color: brand ---------- */
+  --color-brand: #4b4efc;        /* accent words, brand bands, links */
+  --color-brand-hover: #3d40e8;
+  --color-brand-deep: #3628ef;   /* closing/CTA band, gradients */
+  --color-brand-soft: #7b75ff;   /* highlights on dark, illustrations */
+  --color-brand-tint: #ececff;   /* chips, selected rows */
+
+  /* ---------- Color: dark surfaces ---------- */
+  --color-night: #1e1f25;        /* dark feature sections */
+  --color-night-raised: #2a2b33;
+  --color-on-dark: #ffffff;
+  --color-on-dark-muted: rgba(255, 255, 255, 0.74);
+
+  /* ---------- Color: semantic (data / status) ---------- */
+  --color-success: #167647;
+  --color-success-bg: #e6faef;
+  --color-success-solid: #3fbf7f; /* "winning" metric tiles */
+  --color-danger: #b63b32;
+  --color-warning: #ffac1c;
+  --color-highlight: #ffe11c;    /* heatmap hot spot, sparing use */
+
+  /* ---------- Typography ---------- */
+  --font-sans: "DM Sans Variable", "DM Sans", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+
+  --weight-regular: 400;
+  --weight-medium: 500;   /* ALL headings + buttons */
+  --weight-semibold: 600; /* rare: numbers in stat tiles */
+
+  /* Fluid scale: min @ 375px viewport → max @ 1440px */
+  --text-display: clamp(3rem, 1.8rem + 5.1vw, 6rem);       /* 48 → 96  hero */
+  --text-h1: clamp(2.625rem, 1.9rem + 3vw, 4.5rem);        /* 42 → 72  section titles */
+  --text-h2: clamp(2rem, 1.6rem + 1.7vw, 3.25rem);         /* 32 → 52  sub-sections */
+  --text-h3: clamp(1.625rem, 1.45rem + 0.75vw, 2.25rem);   /* 26 → 36  card titles */
+  --text-h4: clamp(1.25rem, 1.18rem + 0.3vw, 1.5rem);      /* 20 → 24  step titles */
+  --text-lead: clamp(1rem, 0.9rem + 0.45vw, 1.375rem);     /* 16 → 22  hero/section intro */
+  --text-body: 1rem;                                        /* 16 */
+  --text-small: 0.875rem;                                   /* 14  nav, buttons, meta */
+  --text-caption: 0.75rem;                                  /* 12  labels, chart axes */
+
+  --leading-tight: 0.95;  /* display/h1 — lines nearly touch */
+  --leading-snug: 1.1;    /* h2–h4 */
+  --leading-normal: 1.45; /* body */
+
+  --tracking-display: -0.05em; /* all headings: tight, confident */
+  --tracking-body: -0.02em;
+  --tracking-label: 0;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --space-1: 0.25rem;  /* 4 */
+  --space-2: 0.5rem;   /* 8 */
+  --space-3: 0.75rem;  /* 12 */
+  --space-4: 1rem;     /* 16 */
+  --space-5: 1.5rem;   /* 24 */
+  --space-6: 2rem;     /* 32 */
+  --space-7: 3rem;     /* 48 */
+  --space-8: 4rem;     /* 64 */
+  --space-9: 6rem;     /* 96 */
+  --space-10: 8rem;    /* 128 */
+  --section-y: clamp(4rem, 2.5rem + 6vw, 8rem);
+  --gutter: clamp(1rem, 0.5rem + 2.2vw, 3rem);
+  --container: 75rem;  /* 1200 */
+  --container-wide: 90rem; /* 1440, for full-bleed framed bands */
+
+  /* ---------- Radius ---------- */
+  --radius-xs: 6px;    /* chips, small tiles */
+  --radius-sm: 12px;   /* inputs inside cards, thumbnails */
+  --radius-md: 20px;   /* standard cards */
+  --radius-lg: 32px;   /* feature cards, product frames */
+  --radius-xl: 40px;   /* big framed sections (bands inset from the edge) */
+  --radius-pill: 999px;/* buttons, nav, input groups, bubbles */
+
+  /* ---------- Elevation (layered, cool-tinted — never pure black) ---------- */
+  --shadow-sm: 0 8px 20px rgba(41, 39, 91, 0.06), 0 24px 40px rgba(41, 39, 91, 0.04);
+  --shadow-md:
+    0 4px 10px rgba(170, 169, 193, 0.1),
+    0 18px 18px rgba(170, 169, 193, 0.09),
+    0 40px 24px rgba(170, 169, 193, 0.05),
+    0 71px 28px rgba(170, 169, 193, 0.01);
+  --shadow-lg:
+    0 4.7px 10.6px rgba(20, 35, 92, 0.1),
+    0 20px 20px rgba(20, 35, 92, 0.09),
+    0 44.6px 27px rgba(20, 35, 92, 0.05),
+    0 80px 31.7px rgba(20, 35, 92, 0.01);
+  --shadow-brand: 0 10px 24px rgba(30, 28, 125, 0.12), 0 24px 42px rgba(30, 28, 125, 0.08);
+
+  /* ---------- Motion ---------- */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1); /* signature ease */
+  --ease-out: ease-out;
+  --dur-fast: 120ms;   /* opacity flicks */
+  --dur-base: 180ms;   /* hover color/bg */
+  --dur-slow: 320ms;   /* size, transform */
+  --dur-reveal: 700ms; /* scroll reveals, word blur-in */
+
+  /* ---------- Layers ---------- */
+  --z-nav: 50;
+  --z-overlay: 80;
+  --z-toast: 100;
+}
