@@ -1,0 +1,12 @@
+// Cloudflare Workers static-assets deploy for the Vite build.
+// Deploy: npm run build && npx wrangler deploy
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "antartech-redesigned",
+  "compatibility_date": "2026-11-15",
+  "assets": {
+    "directory": "./dist",
+    // /styleguide and any other client route fall back to index.html
+    "not_found_handling": "single-page-application"
+  }
+}
