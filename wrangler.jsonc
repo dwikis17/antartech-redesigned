@@ -4,6 +4,8 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "antartech-redesigned",
   "compatibility_date": "2026-11-15",
+  // Custom domain: *.workers.dev is blocked on some Indonesian mobile networks.
+  "routes": [{ "pattern": "antartech.heydwiki.com", "custom_domain": true }],
   "assets": {
     "directory": "./dist",
     // /styleguide and any other client route fall back to index.html
