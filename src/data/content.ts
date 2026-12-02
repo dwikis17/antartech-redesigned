@@ -35,37 +35,24 @@ export const clients = ['MGW Logistics', 'Mai Gei Wo Express', 'Agi Perkasa Kons
 
 export type ServiceKind = 'Web & App Development' | 'Compro & Branding'
 
-export const services: {
-  icon: string
-  title: string
-  tagline: string
-  body: string
-  points: string[]
-  theme: 'brand' | 'light' | 'night'
-}[] = [
+export const services = [
   {
     icon: iconWeb,
     title: 'Web & App Development',
     tagline: 'Helpful and built for growth.',
     body: 'We create web and mobile apps that make life easier for your users — dashboards, internal systems and customer-facing products.',
-    points: ['Dashboards and internal systems', 'Customer-facing web and mobile apps', 'Shipment tracking, scanning and procurement in production'],
-    theme: 'brand',
   },
   {
     icon: iconBranding,
     title: 'Compro & Branding',
     tagline: 'Make your brand stand out.',
     body: 'Company profiles, websites and visual identities that leave a strong impression in your market.',
-    points: ['Company profile websites', 'Your own CMS for news and projects', 'Rebranding and visual identity'],
-    theme: 'light',
   },
   {
     icon: iconOutsourcing,
     title: 'IT Outsourcing',
     tagline: 'Skip the hiring stress.',
     body: 'Our developers and designers work as part of your team, reliably, for as long as you need them.',
-    points: ['Developers and designers', 'Working inside your team and tools', 'For as long as you need them'],
-    theme: 'night',
   },
 ]
 
