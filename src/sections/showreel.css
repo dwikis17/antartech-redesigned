@@ -1,0 +1,5 @@
+/* Showreel band (after hero) — see DESIGN.md §2 brand bands, §5 framed bands. */
+.showreel { overflow: hidden; padding-block: clamp(3rem, 2rem + 4vw, 6rem); }
+.showreel-frame { overflow: hidden; border-radius: var(--radius-xl); background: var(--color-paper); box-shadow: var(--shadow-brand), var(--shadow-lg); }
+.showreel-frame video { display: block; width: 100%; height: auto; aspect-ratio: 1832 / 992; }
+@media (max-width: 640px) { .showreel-frame { border-radius: var(--radius-md); } }

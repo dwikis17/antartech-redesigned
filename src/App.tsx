@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react'
 import './site.css'
 import { Nav } from './sections/Nav'
 import { Hero } from './sections/Hero'
+import { Showreel } from './sections/Showreel'
 import { Story } from './sections/Story'
 import { Services } from './sections/Services'
 import { Work } from './sections/Work'
@@ -28,6 +29,7 @@ export default function App() {
       <Nav />
       <main id="main">
         <Hero />
+        <Showreel />
         <Work />
         <Testimonials />
         <Story />

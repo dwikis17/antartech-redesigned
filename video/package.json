@@ -1,0 +1,22 @@
+{
+  "name": "antartech-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render AntartechFlow out/antartech-flow.mp4",
+    "render:web": "remotion render AntartechFlowEmbed out/antartech-flow-web.mp4 --crf=24 && remotion still AntartechFlowEmbed out/antartech-flow-poster.jpg --frame=300 --jpeg-quality=85",
+    "still": "remotion still AntartechFlow"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "@remotion/google-fonts": "^4.0.548",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}
