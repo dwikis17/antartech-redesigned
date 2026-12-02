@@ -1,3 +1,4 @@
+import { ArrowUpRight } from '../components/ArrowUpRight'
 import { FadeIn } from '../components/Reveal'
 import { articles, testimonials } from '../data/content'
 
@@ -5,7 +6,6 @@ export function Testimonials() {
   return (
     <section id="testimonials" className="section container testimonials">
       <div className="section-head center">
-        <span className="eyebrow">Testimonials</span>
         <h2 className="t-h1">
           Words from our <span className="t-accent">clients</span>
         </h2>
@@ -37,7 +37,6 @@ export function Articles() {
   return (
     <section className="section container articles" aria-labelledby="articles-title">
       <div className="section-head">
-        <span className="eyebrow">Articles</span>
         <h2 id="articles-title" className="t-h2">
           Notes from the <span className="t-accent">workshop</span>
         </h2>
@@ -47,7 +46,7 @@ export function Articles() {
           <a key={a.href} className="article" href={a.href} target="_blank" rel="noreferrer">
             <span className="chip">{a.tag}</span>
             <h3 className="t-h4">{a.title}</h3>
-            <span className="article-link t-small">Read on antartech.co ↗</span>
+            <span className="article-link t-small">Read on antartech.co <ArrowUpRight /><span className="sr-only"> (opens in a new tab)</span></span>
           </a>
         ))}
       </div>

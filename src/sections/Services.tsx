@@ -5,7 +5,6 @@ export function Services() {
   return (
     <section id="services" className="section container services">
       <div className="section-head center">
-        <span className="eyebrow">What we do</span>
         <h2 className="t-h1">
           Three ways we <span className="t-accent">deliver</span>
         </h2>

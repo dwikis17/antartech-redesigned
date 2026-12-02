@@ -9,7 +9,6 @@ export function Story() {
         <div className="story-frame">
           <img className="story-bg" src={flight} alt="" loading="lazy" width={1920} height={1072} />
           <div className="story-copy">
-            <span className="eyebrow">Who we are</span>
             <RevealHeading
               as="h2"
               className="t-h1"

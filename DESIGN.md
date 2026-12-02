@@ -27,7 +27,7 @@ controls, soft layered shadows, framed brand bands), not its identity: our accen
 | Line | `--color-line` | `#EFF0F4` | 1px hairlines |
 | Ink | `--color-ink` | `#111111` | Headings, primary button |
 | Muted | `--color-muted` | `#5B5B74` | Body copy, nav links |
-| Subtle | `--color-subtle` | `#8F9199` | Captions, placeholders |
+| Subtle | `--color-subtle` | `#6B6D77` | Captions, placeholders (≥4.5:1 on Paper, Surface, Sunken) |
 | **Brand** | `--color-brand` | `#4B4EFC` | Accent words, brand bands, links |
 | Brand Deep | `--color-brand-deep` | `#3628EF` | Closing CTA band |
 | Brand Soft | `--color-brand-soft` | `#7B75FF` | Accent on dark backgrounds |
@@ -51,19 +51,20 @@ gradients other than brand → brand-deep.
 
 | Style | Size (375→1440px) | Line-height | Tracking |
 |---|---|---|---|
-| Display | 48 → 96 | 0.95 | −5% |
-| H1 | 42 → 72 | 0.95 | −5% |
-| H2 | 32 → 52 | 1.0 | −5% |
-| H3 | 26 → 36 | 1.1 | −5% |
-| H4 | 20 → 24 | 1.2 | −5% |
+| Display | 42 → 72 | 0.95 | −4% |
+| H1 | 36 → 60 | 0.95 | −4% |
+| H2 | 32 → 52 | 1.0 | −4% |
+| H3 | 26 → 36 | 1.1 | −4% |
+| H4 | 20 → 24 | 1.2 | −4% |
 | Lead | 16 → 22 | 1.4 | −2% |
 | Body | 16 | 1.45 | −2% |
 | Small | 14 | 1.5 | −2% |
 | Caption | 12 | 1.4 | 0 |
 
 Rules: sentence case everywhere (incl. buttons) · headings `text-wrap: balance` · body max ~40rem ·
-one accent phrase per heading via `.t-accent` · eyebrow label (▶ small triangle + text) above section
-titles.
+one accent phrase per heading via `.t-accent` · no eyebrow/kicker labels above headings: the heading
+carries its own weight · tracking never tighter than −4% · external links use the `ArrowUpRight` SVG,
+never a unicode glyph.
 
 ## 4. Layout & spacing
 
@@ -130,7 +131,15 @@ Style brief to reuse in every prompt:
 
 ## 9. Accessibility
 
-- Body text min 4.5:1 — Muted `#5B5B74` on Paper passes (≈6.3:1); Subtle `#8F9199` is captions only.
+- Body text min 4.5:1 — Muted `#5B5B74` on Paper passes (≈6.3:1); Subtle `#6B6D77` (≈4.9:1) is captions and meta only.
 - Brand `#4B4EFC` on white ≈ 5.5:1 — passes AA for text and links. Brand Soft on Night ≈ 4.6:1.
 - Visible focus ring: 2px brand outline, 3px offset.
 - Tap targets ≥ 44px.
+
+## Changelog
+
+- **v0.3 (2026-12-02, Impeccable audit + polish):** Subtle darkened to pass AA; hero display capped at
+  72px and section H1 at 60px so the long tagline doesn't own the fold; heading tracking −5% → −4%;
+  eyebrow labels removed; glyph arrows replaced with an SVG icon; scroll reveals now start visible and
+  hide only under `html.motion-ok`; scrollbar, caret, selection and focus rings themed per surface.
+

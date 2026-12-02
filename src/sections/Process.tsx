@@ -6,7 +6,6 @@ export function Process() {
   return (
     <section id="process" className="section container process">
       <div className="section-head center">
-        <span className="eyebrow">How it works</span>
         <h2 className="t-h1">
           From idea to <span className="t-accent">take-off</span>
         </h2>

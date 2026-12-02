@@ -35,7 +35,7 @@ const swatches: { group: string; items: { name: string; token: string; hex: stri
       { name: 'Surface', token: '--color-surface', hex: '#FFFFFF' },
       { name: 'Sunken', token: '--color-surface-sunken', hex: '#F1F1F5' },
       { name: 'Line', token: '--color-line', hex: '#EFF0F4' },
-      { name: 'Subtle', token: '--color-subtle', hex: '#8F9199', dark: true },
+      { name: 'Subtle', token: '--color-subtle', hex: '#6B6D77', dark: true },
       { name: 'Muted', token: '--color-muted', hex: '#5B5B74', dark: true },
       { name: 'Ink', token: '--color-ink', hex: '#111111', dark: true },
     ],

@@ -1,3 +1,4 @@
+import { ArrowUpRight } from '../components/ArrowUpRight'
 import { useState } from 'react'
 import { LEGACY_SITE, projects, type ServiceKind } from '../data/content'
 
@@ -12,7 +13,6 @@ export function Work() {
       <div className="container">
         <div className="section-head work-head">
           <div>
-            <span className="eyebrow eyebrow-on-dark">Portfolio</span>
             <h2 className="t-h1">
               Work we’ve <span className="accent-on-dark">delivered</span>
             </h2>
@@ -56,7 +56,7 @@ export function Work() {
 
         <div className="work-more">
           <a className="btn btn-on-dark" href={`${LEGACY_SITE}/portfolio`} target="_blank" rel="noreferrer">
-            Full case studies ↗
+            Full case studies <ArrowUpRight /><span className="sr-only"> (opens in a new tab)</span>
           </a>
         </div>
       </div>

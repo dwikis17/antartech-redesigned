@@ -24,7 +24,6 @@ export function Contact() {
     <section id="contact" className="band-brand contact">
       <div className="container contact-inner">
         <div className="contact-copy">
-          <span className="eyebrow eyebrow-on-dark">Get in touch</span>
           <h2 className="t-h1">Let’s build together.</h2>
           <p className="t-lead">
             Tell us what slows your team down. We’ll reply with how we’d approach it — no strings
