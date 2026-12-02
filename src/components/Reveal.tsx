@@ -7,11 +7,13 @@ type Part = string | { accent: string }
 export function RevealHeading({
   parts,
   as: Tag = 'h2',
+  id,
   className = '',
   accentClass = 't-accent',
 }: {
   parts: Part[]
   as?: 'h1' | 'h2' | 'h3'
+  id?: string
   className?: string
   accentClass?: string
 }) {
@@ -27,7 +29,7 @@ export function RevealHeading({
     })
     .map((x, key) => ({ ...x, key }))
   return (
-    <Tag ref={ref} className={`${className} ${inView ? 'is-revealed' : ''}`} aria-label={words.map((x) => x.w).join(' ')}>
+    <Tag ref={ref} id={id} className={`${className} ${inView ? 'is-revealed' : ''}`} aria-label={words.map((x) => x.w).join(' ')}>
       {words.map(({ w, accent, key }) => (
         <span
           key={key}

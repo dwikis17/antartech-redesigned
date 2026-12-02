@@ -6,11 +6,12 @@ export function Hero() {
     <section id="top" className="hero container">
       <div className="hero-copy">
         <h1 className="t-display hero-title">
-          <span className="t-accent">Delivering</span> technologies to your fingertips.
+          Less busywork. Software delivered <span className="t-accent">on time.</span>
         </h1>
         <p className="t-lead hero-lead">
-          Antartech is a software house that helps businesses run smoother, faster and smarter — web
-          and mobile apps, company profiles and dedicated developers, delivered.
+          Antartech builds the web apps, internal systems and company sites that take spreadsheets
+          and manual steps off your team, for logistics, export, construction and other growing
+          businesses. We listen first, move fast and deliver when we say we will.
         </p>
         <div className="hero-actions">
           <a href="#contact" className="btn btn-primary btn-lg">
@@ -30,7 +31,7 @@ export function Hero() {
       </div>
 
       <div className="hero-clients">
-        <p className="t-caption">Trusted by teams at</p>
+        <p className="t-caption">Built for teams at</p>
         <ul>
           {clients.map((c) => (
             <li key={c}>{c}</li>

@@ -1,24 +1,33 @@
 import flight from '../assets/band-flight.webp'
+import { ArrowUpRight } from '../components/ArrowUpRight'
 import { RevealHeading } from '../components/Reveal'
+import { articles } from '../data/content'
 
-/** Brand band with a big framed scene — the "Everything is under control" moment. */
+/** Proof band: one real before/after from the logistics work, told in the brand colour. */
 export function Story() {
+  const caseStudy = articles[0]
   return (
-    <section className="band-brand story" aria-label="Who we are">
-      <div className="container-wide">
-        <div className="story-frame">
-          <img className="story-bg" src={flight} alt="" loading="lazy" width={1920} height={1072} />
-          <div className="story-copy">
-            <RevealHeading
-              as="h2"
-              className="t-h1"
-              parts={['Your routines,', { accent: 'made easier' }, 'through technology.']}
-            />
-            <p className="t-lead story-lead">
-              We build the systems that take the busywork off your plate, so you can focus on what
-              matters most.
-            </p>
-          </div>
+    <section className="band-brand story" aria-labelledby="story-title">
+      <div className="container story-inner">
+        <div className="story-copy">
+          <RevealHeading
+            as="h2"
+            className="t-h1"
+            id="story-title"
+            parts={['From 47 spreadsheets to', { accent: 'one pricing engine.' }]}
+            accentClass="story-accent"
+          />
+          <p className="t-lead story-lead">
+            Most of our work starts where the busywork is. For a logistics client, we replaced 47
+            Excel spreadsheets with a single pricing engine.
+          </p>
+          <a className="btn btn-on-dark btn-lg" href={caseStudy.href} target="_blank" rel="noreferrer">
+            Read how we did it <ArrowUpRight />
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        </div>
+        <div className="image-panel story-panel">
+          <img src={flight} alt="" loading="lazy" width={1920} height={1072} />
         </div>
       </div>
     </section>

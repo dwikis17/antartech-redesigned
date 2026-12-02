@@ -1,4 +1,3 @@
-import steps from '../assets/process-steps.webp'
 import { FadeIn } from '../components/Reveal'
 import { process } from '../data/content'
 
@@ -9,9 +8,6 @@ export function Process() {
         <h2 className="t-h1">
           From idea to <span className="t-accent">take-off</span>
         </h2>
-      </div>
-      <div className="image-panel process-panel">
-        <img src={steps} alt="" loading="lazy" width={1920} height={1072} />
       </div>
       <ol className="process-steps">
         {process.map((s, i) => (

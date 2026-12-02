@@ -28,11 +28,11 @@ export default function App() {
       <Nav />
       <main id="main">
         <Hero />
+        <Work />
+        <Testimonials />
         <Story />
         <Services />
-        <Work />
         <Process />
-        <Testimonials />
         <Articles />
         <Contact />
       </main>

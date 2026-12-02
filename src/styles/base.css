@@ -230,3 +230,5 @@ a { text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 }
 .icon-arrow { flex: none; vertical-align: -0.125em; transition: transform var(--dur-slow) var(--ease-out-expo); }
 a:hover .icon-arrow { transform: translate(2px, -2px); }
+
+p, blockquote, li { text-wrap: pretty; }

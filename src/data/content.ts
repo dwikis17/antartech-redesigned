@@ -19,24 +19,19 @@ import mgwCompro from '../assets/work/mgw-compro.webp'
 import agi from '../assets/work/agi.webp'
 
 export const CONTACT_EMAIL = 'hello@antartech.co'
+export const PARENT_COMPANY = 'PT. Sparknickel Karya Indonesia'
+export const PARENT_NOTE = `Antartech is a brand of ${PARENT_COMPANY}.`
 export const LEGACY_SITE = 'https://www.antartech.co'
 
 export const nav = [
-  { label: 'Services', href: '#services' },
   { label: 'Work', href: '#work' },
+  { label: 'Clients', href: '#testimonials' },
+  { label: 'Services', href: '#services' },
   { label: 'Process', href: '#process' },
-  { label: 'Testimonials', href: '#testimonials' },
 ]
 
-export const clients = [
-  'MGW Logistics',
-  'Mai Gei Wo Express',
-  'Sparknickel Karya Indonesia',
-  'Agi Perkasa Konstruksi',
-  'Anugrah Java Indonesia',
-  'neupsi.id',
-  'BUMN',
-]
+/** External clients only: the parent company is disclosed separately, and "BUMN" is a sector, not a name. */
+export const clients = ['MGW Logistics', 'Mai Gei Wo Express', 'Agi Perkasa Konstruksi', 'Anugrah Java Indonesia', 'neupsi.id']
 
 export type ServiceKind = 'Web & App Development' | 'Compro & Branding'
 
@@ -71,56 +66,70 @@ export const capabilities = [
 
 export const projects: {
   title: string
+  /** The technical name, shown under the plain-language title. */
+  label: string
   client: string
   kind: ServiceKind
   image: string
   points: string[]
+  featured?: boolean
+  note?: string
 }[] = [
   {
-    title: 'B2B Export Forwarder MIS',
+    title: 'Shipment tracking for an export forwarder',
+    label: 'B2B export forwarder management system',
     client: 'Mai Gei Wo Express',
+    featured: true,
     kind: 'Web & App Development',
     image: mgwMis,
     points: ['Tracking-number generation', 'Real-time package location', 'Master dashboard for oversight'],
   },
   {
-    title: 'Procurement Management System',
-    client: 'Sparknickel Karya Indonesia',
+    title: 'Procurement from quote to invoice',
+    label: 'Procurement management system',
+    client: 'PT. Sparknickel Karya Indonesia',
+    note: 'In-house: Antartech is a brand of PT. Sparknickel Karya Indonesia.',
     kind: 'Web & App Development',
     image: sparknickel,
     points: ['Quotations and purchase orders', 'Client-ready invoices', 'Customer tracking page'],
   },
   {
-    title: 'MGW Logistics Company Profile',
+    title: 'Company site and inquiry system for a logistics firm',
+    label: 'MGW Logistics company profile',
     client: 'MGW Logistics',
     kind: 'Compro & Branding',
     image: mgwCompro,
     points: ['Sea, air and project cargo showcase', 'Custom CMS for ops data and blog', 'Inquiry system for lead conversion'],
   },
   {
-    title: 'Agi Perkasa Konstruksi Rebranding',
+    title: 'Rebrand and investor site for a construction firm',
+    label: 'Agi Perkasa Konstruksi rebranding',
     client: 'PT. Agi Perkasa Konstruksi',
     kind: 'Compro & Branding',
     image: agi,
-    points: ['Industrial EPC portfolio platform', 'Multilingual content for global investors', 'Custom CMS for project updates'],
+    points: ['Portfolio of industrial (EPC) projects', 'Multilingual content for global investors', 'Custom CMS for project updates'],
   },
   {
-    title: 'Web-Based Mobile Logistics Scanner',
+    title: 'Phone-based scanning for export shipments',
+    label: 'Web-based mobile logistics scanner',
     client: 'Mai Gei Wo Express',
+    featured: true,
     kind: 'Web & App Development',
     image: scanner,
     points: ['Barcode/QR inbound, outbound and customs', 'Streamlined export bagging', 'Live sync with the main dashboard'],
   },
   {
-    title: 'Agricultural Commodity Website',
+    title: 'Website for an agricultural commodity business',
+    label: 'Agricultural commodity company website',
     client: 'PT Anugrah Java Indonesia',
     kind: 'Compro & Branding',
     image: anugrah,
     points: ['Professional company website', 'Cohesive branding strategy', 'Stronger online presence'],
   },
   {
-    title: 'Assessment Center Company Profile',
-    client: 'BUMN',
+    title: 'Company profile for a state-owned assessment center',
+    label: 'Assessment center company profile',
+    client: 'BUMN (state-owned enterprise)',
     kind: 'Compro & Branding',
     image: bumn,
     points: ['Refined content', 'Layout and visual style', 'Reusable template for future use'],
@@ -145,14 +154,7 @@ export const process = [
   },
 ]
 
-export const testimonials = [
-  {
-    quote:
-      'Thank you to the Antartech team for building the purchase system at PT Sparknickel Karya Indonesia. The system runs effectively and we still use it today. Our work has become more efficient and much easier with it. The team always responds quickly, with real solutions, and professionally to every request and fix we raise.',
-    name: 'Siti Amalia',
-    role: 'Finance, PT Sparknickel Karya Indonesia',
-    note: 'Translated from Indonesian',
-  },
+export const testimonials: { quote: string; name: string; role: string; note?: string; disclosure?: string }[] = [
   {
     quote:
       'They listened attentively to our needs, and created a spot-on and seamless website interface. Antartech even took a step further by adding some details and features that we did not know we need them before.',
@@ -164,6 +166,14 @@ export const testimonials = [
       'Thank you so much for the service ✨ Really great — it matched the design we requested, and the work was fast too. Five stars, very recommended!',
     name: 'Vania',
     role: 'Staff, BUMN company',
+    note: 'Translated from Indonesian',
+  },
+  {
+    quote:
+      'Thank you to the Antartech team for building the purchase system at PT Sparknickel Karya Indonesia. The system runs effectively and we still use it today. Our work has become more efficient and much easier with it. The team always responds quickly, with real solutions, and professionally to every request and fix we raise.',
+    name: 'Siti Amalia',
+    role: 'Finance, PT Sparknickel Karya Indonesia',
+    disclosure: 'Our parent company',
     note: 'Translated from Indonesian',
   },
 ]
